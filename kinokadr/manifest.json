@@ -1,0 +1,25 @@
+{
+  "name": "Кинокадр — кинотеатр и билеты",
+  "short_name": "Кинокадр",
+  "lang": "ru",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#191019",
+  "theme_color": "#191019",
+  "icons": [
+    {
+      "src": "assets/img/icon/kino-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/img/icon/kino-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
